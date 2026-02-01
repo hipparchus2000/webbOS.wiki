@@ -1,0 +1,16 @@
+**__# Welcome to the webbOS wiki!__**
+
+webbOS is an OS written entirely in Rust by Moonshot Kimi K2.5 code. In this development phase of one week it costs $0.
+Thereafter $10 a month.
+
+WebbOS comprises Bootloader, Kernel, and drivers, and then login screen and a browser with javascript.
+The intention is that the browser shows a desktop, and within that there is another browser. 
+There will be an appstore from which Progressive Web Apps can be installed.
+
+Days: (note Kimi was not running for the entire day as there is a 100 step limit, and I wasn't around to kick it off again) 
+1. Most of the code was written in one evening by Kimi, to the point where the bootloader worked.
+2. Debugging the kernel drivers. 
+3. got VESA driver working.
+4. Fixed an error with the timer interrupt, login screen now shows on VESA.
+<img width="955" height="661" alt="image" src="https://github.com/user-attachments/assets/654916b2-d489-4f5c-acc6-b06d9bf5d562" />
+
