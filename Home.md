@@ -1,7 +1,7 @@
 **__# Welcome to the webbOS wiki!__**
 
 webbOS is an OS written entirely in Rust by Moonshot Kimi K2.5 code. In this development phase of one week it costs $0.
-Thereafter $10 a month.
+Thereafter $19 a month.
 
 WebbOS comprises UEFI Bootloader, Kernel, and drivers, and then login screen and a browser with Javascript.
 The intention is that the browser shows a desktop, and within that there is another browser. 
@@ -14,4 +14,5 @@ Days: (note Kimi was not running for the entire day as there is a 100 step limit
 3. got VESA driver working.
 4. Fixed an error with the timer interrupt, login screen now shows on VESA.
 <img width="955" height="661" alt="image" src="https://github.com/user-attachments/assets/654916b2-d489-4f5c-acc6-b06d9bf5d562" />
+run out of usage limit so next tranche will be in 4 days time! 
 
