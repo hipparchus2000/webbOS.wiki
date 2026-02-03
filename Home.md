@@ -17,4 +17,7 @@ Days: (note Kimi was not running for the entire day as there is a 100 step limit
 run out of usage limit so next tranche will be in 4 days time! 
 Aha so used some claude code tokens ($20). Claude fixed the interrupts, then started work on the desktop:
 
+<img width="958" height="677" alt="desktop2" src="https://github.com/user-attachments/assets/edb0b61d-7398-444a-b8ff-60a8bce5e6e2" />
+
+
 <img width="953" height="600" alt="desktop" src="https://github.com/user-attachments/assets/a9409cea-07fa-41e9-b490-fc8de0381b37" />
