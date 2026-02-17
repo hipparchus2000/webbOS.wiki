@@ -1,3 +1,9 @@
+## Support the Project ☕
+If you find this tool helpful, feel free to buy me a coffee!
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Stripe-orange?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://buy.stripe.com/cNi5kDb0Q5Wp663gdgbjW00)
+
+
 **__# Welcome to the webbOS wiki!__**
 
 webbOS is an OS written entirely in Rust by Moonshot Kimi K2.5 code. In this development phase of one week it costs $0.
