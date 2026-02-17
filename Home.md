@@ -12,7 +12,7 @@ Thereafter $19 a month.
 WebbOS comprises UEFI Bootloader, Kernel, and drivers, and then login screen and a browser with Javascript.
 The intention is that the browser shows a desktop, and within that there is another browser. 
 There will be an appstore from which Progressive Web Apps can be installed.
-Initially this is targeting X64 CPUs. I'm thinking of then trying to get it to run on an ARM64 on say a Raspberry Pi.
+Initially this is targeting X64 CPUs. It also runs on ARM64 on Raspberry Pi.
 
 Days: (note Kimi was not running for the entire day as there is a 100 step limit, and I wasn't around to kick it off again) 
 1. Most of the code was written in one evening by Kimi, to the point where the bootloader worked.
